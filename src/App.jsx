@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useCallback, useMemo } from 'react';
+import { useState, useEffect, useCallback, useMemo } from 'react';
 import Header from './components/Header';
 import SemesterSelector from './components/SemesterSelector';
 import SubjectForm, { getRowKey } from './components/SubjectForm';

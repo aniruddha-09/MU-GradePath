@@ -1,5 +1,4 @@
-import React from 'react';
-import { gradeToGradePoint, GRADE_OPTIONS_FOR_KT, GRADE_TABLE } from '../utils/calculator';
+import { gradeToGradePoint, GRADE_OPTIONS_FOR_KT } from '../utils/calculator';
 import { getRowKey } from './SubjectForm';
 
 const GRADE_COLORS = {
@@ -25,7 +24,7 @@ export default function KTRecovery({ subjectRows, rowResults, ktData, onKTChange
         KT / Revaluation Recovery — Backlog Mode
       </div>
       <div style={{ fontSize: '0.8rem', color: '#AAAAAA', marginBottom: '16px' }}>
-        Toggle "Backlog Mode" on any subject/lab row. Set the previous grade (F) and the new grade after clearing to update your SGPI.
+        Toggle {'"Backlog Mode"'} on any subject/lab row. Set the previous grade (F) and the new grade after clearing to update your SGPI.
         Credits are only added once marked as passed.
       </div>
 

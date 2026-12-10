@@ -1,4 +1,3 @@
-import React from 'react';
 import { totalMarksToGrade, calculateTheoryPercent, calculateLabPercent } from '../utils/calculator';
 
 const GRADE_COLORS = {
@@ -48,7 +47,7 @@ export default function SubjectForm({ subjectRows, marks, onMarksChange }) {
         Enter Marks
       </div>
       <div className="subject-table">
-        {subjectRows.map((row, i) => {
+        {subjectRows.map((row) => {
           const rowKey = getRowKey(row);
           const grade = getGrade(rowKey);
           const m = marks[rowKey] || {};

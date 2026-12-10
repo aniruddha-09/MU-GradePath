@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { calculateMinEndSem } from '../utils/calculator';
 import { getRowKey } from './SubjectForm';
 

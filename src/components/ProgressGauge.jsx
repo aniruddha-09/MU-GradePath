@@ -1,5 +1,3 @@
-import React from 'react';
-
 function getGaugeColor(sgpi) {
   if (sgpi >= 9) return '#39FF14';
   if (sgpi >= 8) return '#00F0FF';

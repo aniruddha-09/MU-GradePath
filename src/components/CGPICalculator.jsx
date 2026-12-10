@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { calculateCGPI, cgpiToPercentage } from '../utils/calculator';
 
 export default function CGPICalculator() {
