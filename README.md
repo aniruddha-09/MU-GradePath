@@ -24,7 +24,7 @@ Live Demo: [https://mu-pointer-pro.vercel.app](https://mu-pointer-pro.vercel.app
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/ani-coder01/MU-GradePath.git
+   git clone https://github.com/aniruddha-09/MU-GradePath.git
    cd MU-GradePath
    ```
 
@@ -41,6 +41,12 @@ Live Demo: [https://mu-pointer-pro.vercel.app](https://mu-pointer-pro.vercel.app
 4. **Build for production:**
    ```bash
    npm run build
+   ```
+
+5. **Lint and test:**
+   ```bash
+   npm run lint
+   npm test
    ```
 
 ## 📝 MU Grading Formula Reference

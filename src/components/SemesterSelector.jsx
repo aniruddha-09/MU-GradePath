@@ -1,4 +1,3 @@
-import React from 'react';
 import { getAllSemesters } from '../utils/subjectData';
 
 export default function SemesterSelector({ semester, onSemesterChange }) {

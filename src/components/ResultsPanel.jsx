@@ -1,4 +1,3 @@
-import React from 'react';
 import { cgpiToPercentage } from '../utils/calculator';
 
 const GRADE_COLORS = {
@@ -19,9 +18,6 @@ export default function ResultsPanel({ sgpiResult }) {
   rowResults.forEach(s => {
     gradeCounts[s.grade] = (gradeCounts[s.grade] || 0) + 1;
   });
-
-  const failCount = gradeCounts['F'] || 0;
-  const passCount = rowResults.length - failCount;
 
   // Separate theory and lab credit sums
   const theoryCr = rowResults.filter(r => r.rowType === 'theory').reduce((s, r) => s + r.credits, 0);
