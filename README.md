@@ -2,7 +2,9 @@
 
 A modern, fast, and privacy-focused SGPI/CGPI Calculator & Grade Predictor built specifically for Mumbai University (MU) Engineering students (REV-2019 C-Scheme). 
 
-Live Demo: [https://mu-pointer-pro.vercel.app](https://mu-pointer-pro.vercel.app) *(Replace with your actual Vercel domain)*
+Live Demo: [https://mu-pointer-pro.vercel.app](https://mu-pointer-pro.vercel.app)
+
+![The calculator with sample Semester 4 marks filled in](docs/calculator.png)
 
 ## ✨ Features
 
@@ -16,7 +18,7 @@ Live Demo: [https://mu-pointer-pro.vercel.app](https://mu-pointer-pro.vercel.app
 
 ## 🚀 Tech Stack
 
-- **Frontend Framework**: React 18 + Vite
+- **Frontend Framework**: React 19 + Vite
 - **Styling**: Vanilla CSS (Custom Neo-Brutalist Theme) + Tailwind CSS (Utility classes)
 - **Deployment**: Vercel
 
@@ -51,7 +53,7 @@ Live Demo: [https://mu-pointer-pro.vercel.app](https://mu-pointer-pro.vercel.app
 
 ## 📝 MU Grading Formula Reference
 
-- **SGPI Formula**: `Σ(Theory_GP × Theory_Cr) + Σ(Lab_GP × Lab_Cr) / Total Credits`
+- **SGPI Formula**: `(Σ(Theory_GP × Theory_Cr) + Σ(Lab_GP × Lab_Cr)) / Total Credits`
 - **CGPI to Percentage**:
   - `CGPI < 7` : `7.1 × CGPI + 12`
   - `CGPI ≥ 7` : `7.4 × CGPI + 12`
